@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
-"""The entry, one line."""
+"""A one-line entry for a make.fun bounty."""
 
-print('In 2052 humanity goes extinct, and the last sound on Earth is a Roomba bumping into the same wall it has already bumped into 40,000 times.')
+PLACEHOLDER_LINE = "TBD"
+print(PLACEHOLDER_LINE)
